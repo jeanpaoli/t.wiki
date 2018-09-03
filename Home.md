@@ -6,7 +6,7 @@ Examples include XML support in the browser, XML authoring for end-users, and mu
 
 Today, the community at large can have a tremendous impact: unlike the early days of markup technology, most of the tools that we would need are now open source or can be extended easily (e.g. many proprietary browsers and tools support open formats and APIs).
 
-Let’s start by opening as many [issues](https:/www.github.com/jeanpaoli/technologies/issues) as possible and establish a list of technologies that we want to see created or enhanced to extend the convenient and everyday use of declarative markup. Issues could be for example about general code for declarative markup, declarative markup standards, tools for specific markup vocabularies…
+Let’s start by opening as many [issues](https://github.com//jeanpaoli/technologies/issues) as possible and establish a list of technologies that we want to see created or enhanced to extend the convenient and everyday use of declarative markup. Issues could be for example about general code for declarative markup, declarative markup standards, tools for specific markup vocabularies…
 
 Please open one issue at a time, categorized by main subject. 
 
